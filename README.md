@@ -20,7 +20,7 @@ Instala Termux desde [F-Droid](https://f-droid.org/packages/com.termux/) y ejecu
 
 ```
 pkg update -y && pkg install -y git
-git clone https://github.com/TU_USUARIO/TU_REPO.git botstickers
+git clone https://github.com/larpskidtring/whatsapp-sticker-bot.git botstickers
 cd botstickers
 bash start.sh
 ```
